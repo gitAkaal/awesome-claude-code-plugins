@@ -394,6 +394,7 @@ Community-maintained plugin marketplaces you can add to access additional plugin
 | Marketplace | Description | Install |
 |-------------|-------------|---------|
 | [ykdojo/claude-code-tips](https://github.com/ykdojo/claude-code-tips?tab=readme-ov-file#install-the-dx-plugin) | dx plugin: GitHub Actions analysis (`/gha`), conversation cloning (`/clone`, `/half-clone`), context handoffs (`/handoff`), Reddit fetching (`/reddit-fetch`) | `claude plugin marketplace add ykdojo/claude-code-tips` then `claude plugin install dx@ykdojo` |
+| [gitAkaal/stalecut](https://github.com/gitAkaal/stalecut) | stalecut plugin: reviews AI-written changes for old code left behind, unused and copied code, complexity and security (`/stalecut`, `/stalecut sweep`) | `claude plugin marketplace add gitAkaal/stalecut` then `claude plugin install stalecut@stalecut` |
 
 
 ### Skills & Frameworks
